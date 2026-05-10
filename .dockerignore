@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+chroma_db_rag
+local_models
+*.parquet
+.git
+.DS_Store
+checkpoints.db
+*.log
+*.pkl
+

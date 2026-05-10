@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  # 后端 API 服务
+  backend:
+    build: .
+    container_name: rag-backend
+    volumes:
+      - ./chroma_db_rag:/app/chroma_db_rag          # 挂载向量库
+      - ./local_models:/app/local_models
+      - ./data:/app/data # 必须挂载模型文件
+      - ./.env:/app/.env                            # 挂载环境变量
+    environment:
+      - CHROMA_PERSIST_DIR=/app/chroma_db_rag
+      - RAG_BACKEND=wiki                            # 可选
+    ports:
+      - "8000:8000"
+    command: uvicorn api:app --host 0.0.0.0 --port 8000 --reload
+
+  # 前端 Streamlit UI 服务
+  frontend:
+    build: .
+    container_name: rag-frontend
+    volumes:
+      - ./.env:/app/.env
+    environment:
+      - API_URL=http://backend:8000/chat
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    command: streamlit run ui.py --server.port 8501 --server.address 0.0.0.0

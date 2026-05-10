@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+streamlit
+langchain
+langchain-openai
+langgraph
+langgraph-checkpoint-sqlite
+chromadb
+sentence-transformers
+pydantic
+python-dotenv
+rank-bm25
+jieba
+tqdm
+pandas
+numpy

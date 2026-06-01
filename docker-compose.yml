@@ -1,10 +1,28 @@
 version: '3.8'
 
 services:
+  # Redis 集中式会话缓存
+  redis:
+    image: redis:6-alpine
+    container_name: rag-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: always
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
   # 后端 API 服务
   backend:
     build: .
     container_name: rag-backend
+    depends_on:
+      redis:
+        condition: service_healthy
     volumes:
       - ./chroma_db_rag:/app/chroma_db_rag          # 挂载向量库
       - ./local_models:/app/local_models
@@ -13,6 +31,8 @@ services:
     environment:
       - CHROMA_PERSIST_DIR=/app/chroma_db_rag
       - RAG_BACKEND=wiki                            # 可选
+      - MEMORY_BACKEND=redis                        # 使用 Redis 记忆后端
+      - REDIS_URL=redis://redis:6379/0
     ports:
       - "8000:8000"
     command: uvicorn api:app --host 0.0.0.0 --port 8000 --reload
@@ -30,3 +50,6 @@ services:
     depends_on:
       - backend
     command: streamlit run ui.py --server.port 8501 --server.address 0.0.0.0
+
+volumes:
+  redis_data:

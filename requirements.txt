@@ -14,3 +14,6 @@ jieba
 tqdm
 pandas
 numpy
+redis
+scikit-learn
+ragas  # RAG 端到端评估：python evaluate_hyde_rag.py

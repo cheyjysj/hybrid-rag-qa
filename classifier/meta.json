@@ -1,0 +1,12 @@
+{
+    "label_to_name": {
+        "0": "domain",
+        "1": "wiki"
+    },
+    "name_to_label": {
+        "domain": 0,
+        "wiki": 1
+    },
+    "confidence_threshold": 0.7,
+    "description": "阈值可被环境变量 RAG_CLASSIFIER_THRESHOLD 覆盖"
+}

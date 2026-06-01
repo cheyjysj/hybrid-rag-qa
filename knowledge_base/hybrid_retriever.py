@@ -232,6 +232,9 @@ class HybridRetriever:
         return final_results
 
 
+
+
+
 if __name__ == "__main__":
     # 请确保以下路径与你的实际环境一致
     CHROMA_PERSIST_DIR = r"E:\RAG_project\chroma_db_rag"

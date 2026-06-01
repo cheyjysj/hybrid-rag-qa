@@ -1,0 +1,31 @@
+{"query": "中国人民大学2018年艺术类（音乐表演）专业网上报名的网址是什么？", "ground_truth": "http://bkbm.ruc.edu.cn/"}
+{"query": "郑杭生教授曾赴哪些国家的大学进行学术交流？", "ground_truth": "美国杜克大学、哈佛大学，英国伦敦政治经济学院，日本立命馆大学，澳大利亚悉尼科技大学"}
+{"query": "郑杭生教授的社会学代表作中哪一部是英文版的？", "ground_truth": "《中国社会学史新编》（中英文版）"}
+{"query": "国学馆的总建筑面积是多少？", "ground_truth": "28516平方米"}
+{"query": "蒙彼利埃保罗-瓦莱里大学的著名校友中包括哪部文学名著的作者？", "ground_truth": "《巨人传》拉伯雷"}
+{"query": "KEDGE商学院是由哪两所商学院合并而成的？", "ground_truth": "马赛高等商学院和法国波尔多高等商学院"}
+{"query": "中国人民大学2022年提前批外国语言文学类是否要求考生参加外语口试？", "ground_truth": "如所在省份统一组织外语口试，考生须参加口试且成绩合格"}
+{"query": "中法学院是由中国人民大学与哪几所法国院校合作创办的？", "ground_truth": "法国索邦大学、蒙彼利埃保罗-瓦莱里大学、KEDGE商学院"}
+{"query": "中法学院2023年招生专业中是否包含人力资源管理？", "ground_truth": "包含"}
+{"query": "理学院心理学系与哪些国外院校建立了良好合作关系？", "ground_truth": "芝加哥职业心理学院、美国Hofstra大学、英国Bournemouth大学、土耳其KOC大学"}
+{"query": "数字经济专业的课程设置以什么为基础？", "ground_truth": "经济学类课程"}
+{"query": "中国人民大学在教育部最新一轮学科评估中获评A+的学科数量是多少？", "ground_truth": "9个"}
+{"query": "工商管理-法学实验班是由哪两个学院合办的？", "ground_truth": "商学院和法学院"}
+{"query": "刘文杰获得了联合国儿童基金会第几批爱心大使荣誉称号？", "ground_truth": "第四批"}
+{"query": "社会学类包含哪两个教学环节专业？", "ground_truth": "社会学、社会工作"}
+{"query": "中国人民大学2018年艺术类（音乐表演）专业三试费是多少？", "ground_truth": "80元/生"}
+{"query": "In which year was the Murray Hospital Clinic in the Murray Downtown Residential Historic District established?", "ground_truth": "1927年"}
+{"query": "Who was the Industrial Workers of the World activist treated by Dr. Frank McHugh?", "ground_truth": "Joe Hill"}
+{"query": "Which organization organizes the Arts Olympiad?", "ground_truth": "International Child Art Foundation"}
+{"query": "What is the age range for children participating in the Arts Olympiad?", "ground_truth": "8 to 12 years old"}
+{"query": "In which year was the first Arts Olympiad launched?", "ground_truth": "1999年"}
+{"query": "In which year was the name 'Whitgift' first attested in historical records?", "ground_truth": "circa 1080"}
+{"query": "What is the meaning of the name 'Whitgift'?", "ground_truth": "Hviti's or Hwita's gift"}
+{"query": "In which year was Mario Duschenes appointed as an Officer of the Order of Canada?", "ground_truth": "1985年"}
+{"query": "Which subway line does the Gates Avenue station serve?", "ground_truth": "BMT Jamaica Line"}
+{"query": "What was the original name of Pima Community College?", "ground_truth": "Pima College"}
+{"query": "Provide an example of a dry run in the aerospace industry.", "ground_truth": "Testing a jet's pilot ejection seat while the jet is parked on the ground, rather than in flight"}
+{"query": "What type of music act is First State?", "ground_truth": "trance act"}
+{"query": "Who directed the music video for Shakira's song 'Can't Remember to Forget You'?", "ground_truth": "Joseph Kahn"}
+{"query": "What is the flagship species of Chilika Lake?", "ground_truth": "Irrawaddy dolphin (Orcaella brevirostris)"}
+{"query": "What was the primary function of Rommel's asparagus during the Normandy landings?", "ground_truth": "Used for defense to hinder glider landings"}

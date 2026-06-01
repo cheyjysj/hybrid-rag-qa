@@ -21,7 +21,7 @@ questions = [
     "La Mirada 的性别比例是男多还是女多?",                             # -> wiki
 ]
 
-agent, conn = create_agent_instance()
+agent = create_agent_instance()
 session_id = f"test_session_{int(time.time())}"
 config = {"configurable": {"thread_id": session_id}}
 
@@ -39,4 +39,3 @@ for i, q in enumerate(questions, 1):
 total_end = time.time()
 print("\n" + "=" * 60)
 print(f"对话结束，总耗时: {total_end - total_start:.2f} 秒")
-conn.close()
